@@ -1,0 +1,17 @@
+variant,k,ARI_count,ARI_count_std,NMI_count,ARI_occ,NMI_occ
+"baseline (15 channels, standard scaler)",2,0.752,0.047,0.616,0.758,0.64
+"baseline (15 channels, standard scaler)",4,0.537,0.037,0.495,0.517,0.464
++ S5_CO2_Slope,2,0.77,0.043,0.639,0.775,0.662
++ S5_CO2_Slope,4,0.574,0.064,0.535,0.566,0.529
+log1p on light & sound,2,0.792,0.126,0.642,0.833,0.725
+log1p on light & sound,4,0.386,0.122,0.428,0.39,0.44
+RobustScaler,2,0.24,0.21,0.172,0.222,0.193
+RobustScaler,4,0.544,0.091,0.362,0.512,0.402
+without CO2 (14 channels),2,0.77,0.055,0.62,0.781,0.666
+without CO2 (14 channels),4,0.456,0.023,0.466,0.451,0.458
+without PIR (13 channels),2,0.684,0.047,0.571,0.685,0.564
+without PIR (13 channels),4,0.604,0.06,0.562,0.583,0.516
+PCA keeping 90 % variance (fold-fitted),2,0.75,0.042,0.612,0.758,0.639
+PCA keeping 90 % variance (fold-fitted),4,0.589,0.078,0.53,0.574,0.516
+5 aggregated features (EDA summaries + CO2),2,0.759,0.071,0.61,0.762,0.638
+5 aggregated features (EDA summaries + CO2),4,0.641,0.121,0.481,0.622,0.507

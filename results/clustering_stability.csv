@@ -1,0 +1,6 @@
+k,seeds10_pairwise_ARI_mean,seeds10_pairwise_ARI_min,seeds10_distinct_solutions,seeds10_ARI_vs_count_mean,seeds10_ARI_vs_count_std,seeds10_NMI_vs_count_mean,seeds10_NMI_vs_count_std,seeds1_pairwise_ARI_mean,seeds1_pairwise_ARI_min,seeds1_distinct_solutions,resample_ARI_mean,resample_ARI_std,resample_ARI_min,daywise_ARI_mean,daywise_ARI_min
+2,1.0,1.0,1,0.784,0.0,0.607,0.0,1.0,1.0,1,0.997,0.004,0.985,0.815,0.736
+3,0.998,0.994,5,0.577,0.001,0.471,0.0,0.98,0.949,6,0.977,0.025,0.924,0.835,0.764
+4,1.0,0.999,3,0.543,0.0,0.469,0.0,0.877,0.35,7,0.996,0.003,0.984,0.6,0.455
+5,0.825,0.391,12,0.455,0.08,0.414,0.018,0.673,0.332,23,0.949,0.16,0.386,0.528,0.413
+6,0.801,0.407,12,0.282,0.107,0.371,0.037,0.64,0.358,23,0.944,0.143,0.482,0.553,0.36
