@@ -1,0 +1,9 @@
+subset,model,n_features,RMSE,MAE,R2,R2_f0,R2_f1,R2_f2
+Temperature only,Random forest,5,96.0098,44.5703,0.7694,0.8988,0.6026,0.5079
+Temperature only,Ridge,5,132.0325,98.8354,0.564,0.6419,0.607,-0.095
+Light + sound + PIR (no temperature),Random forest,13,155.0396,104.6506,0.3988,0.5283,0.3038,-0.2367
+Light + sound + PIR (no temperature),Ridge,13,147.166,98.1067,0.4583,0.4985,0.3981,0.1377
+Temperature + light,Random forest,10,66.5699,35.4546,0.8892,0.9275,0.8258,0.821
+Temperature + light,Ridge,10,115.0238,86.2593,0.6691,0.7966,0.6131,0.0985
+All (REG_ENG),Random forest,18,67.6816,34.1386,0.8854,0.9241,0.8274,0.8012
+All (REG_ENG),Ridge,18,113.0612,85.1626,0.6803,0.7983,0.6309,0.1392
