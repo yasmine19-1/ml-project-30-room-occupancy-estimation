@@ -21,3 +21,9 @@ The raw input is `data/Occupancy_Estimation.csv`. Run the notebook top to bottom
 - Define `REG_ENG` and `CLF_ENG` by adding row-wise mean temperature, mean light, maximum sound, and any-PIR-active features.
 - Assign folds from the existing whole-day group splits and store their ids as 0, 1, and 2.
 - Fit scaling, PCA, imputation, and any resampling inside training folds in later model work. Past-window features are not included in the flat v1 CSV because their session-start warm-up values need fold-scoped handling.
+
+## Role D: NumPy from scratch and validation
+
+- `src/numpy_models.py`: `RidgeNP`, `SoftmaxNP`, `KMeansNP` (NumPy only). `src/cv.py`: `group_fold_splits` (leave-one-date-group-out, used by all notebooks) and `time_block_splits` (forward blocks with a purge gap).
+- `notebooks/04_numpy_from_scratch.ipynb`: NumPy vs scikit-learn for the three tasks, leakage audit, leaky-vs-grouped comparison. Report draft: `reports/numpy_validation_section.md`.
+- Run order: `00_eda` (creates `data/occupancy_prepared.csv`), then `01`–`04`, each from a fresh kernel; seed 42 (`src/config.py`); versions pinned in `requirements.txt`.

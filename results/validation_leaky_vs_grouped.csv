@@ -1,0 +1,3 @@
+,R2 ridge (REG_ENG),macro-F1 softmax (CLF_ENG)
+random shuffled 3-fold (LEAKY),0.835,0.981
+day-group 3-fold (used),0.405,0.799
