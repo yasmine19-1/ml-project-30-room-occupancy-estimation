@@ -17,6 +17,8 @@ Preprocessing, feature engineering, PCA, cross-validation, interpretation and th
 
 ## Run
 
+Requires Python 3.12 or newer. On Windows, activate with `.venv\Scripts\activate`.
+
 From the project root, create the environment and install the dependencies:
 
 ```bash
@@ -36,7 +38,7 @@ Then run each notebook top to bottom from a fresh kernel, in this order. All ran
 | 4 | `notebooks/03_clustering.ipynb` | Environmental-state clustering vs occupancy | `results/clustering_*.csv`, `results/fig7`–`fig12` |
 | 5 | `notebooks/04_numpy_from_scratch.ipynb` | NumPy implementations vs scikit-learn, validation audit | `results/numpy_*.csv`, `results/fig20`–`fig21` |
 
-The raw input is `data/Occupancy_Estimation.csv`. Notebooks 01–04 read `data/occupancy_prepared.csv`, which `00_eda` writes (its section 14); the prepared file is also committed, so they can be run on their own. Report drafts are in `reports/`.
+The raw input is `data/Occupancy_Estimation.csv`. Notebooks 01–04 read `data/occupancy_prepared.csv`, which `00_eda` writes (its section 14); the prepared file is also committed, so they can be run on their own. The final report is `reports/Report.pdf`; the section drafts are next to it.
 
 ## Preparation decisions
 

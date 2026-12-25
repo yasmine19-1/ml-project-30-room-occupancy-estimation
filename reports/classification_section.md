@@ -12,9 +12,9 @@ We compared a majority-class baseline (Dummy), logistic regression and Random Fo
 |---|---|---|---|
 | Dummy | 0.812 | 0.250 | 0.224 |
 | Logistic regression | 0.955 | 0.846 | 0.861 |
-| Logistic regression, balanced | **0.958** | **0.862** | **0.876** |
+| Logistic regression, balanced | **0.958** | **0.862** | **0.875** |
 | Random Forest | 0.949 | 0.820 | 0.840 |
-| Random Forest, balanced | 0.944 | 0.789 | 0.823 |
+| Random Forest, balanced | 0.949 | 0.810 | 0.839 |
 | Random Forest, SMOTE | 0.952 | 0.824 | 0.860 |
 
 Balanced logistic regression performed best, although by a small margin. Balanced weights helped logistic regression slightly but not Random Forest.

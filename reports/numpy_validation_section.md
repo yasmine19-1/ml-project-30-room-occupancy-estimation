@@ -23,7 +23,7 @@ The project must contain at least one model implemented from scratch with NumPy 
 | Task | NumPy | scikit-learn | Saved result of the other role |
 |---|---|---|---|
 | Regression, ridge, REG_ENG (pooled RMSE / R²) | 113.06 ppm / 0.680 | 113.06 ppm / 0.680 | 113.06 ppm / 0.680 (`reg_results.csv`) |
-| Classification, CLF_ENG (macro-F1 / balanced acc.) | 0.873 / 0.861 | 0.874 / 0.861 | 0.876 / 0.862 (`clf_results.csv`) |
+| Classification, CLF_ENG (macro-F1 / balanced acc.) | 0.873 / 0.861 | 0.873 / 0.860 | 0.875 / 0.862 (`clf_results.csv`) |
 | Classification, CLF_BASE (macro-F1) | 0.872 | 0.872 | 0.872 |
 | Clustering, k = 2 (held-out ARI) | 0.750 | 0.752 | 0.752 (`clustering_results.csv`) |
 | Clustering, k = 3 (held-out ARI) | 0.593 | 0.594 | — |
@@ -45,7 +45,7 @@ The project must contain at least one model implemented from scratch with NumPy 
 | Random shuffled 3-fold (leaky) | 0.835 | 0.981 |
 | Day-group 3-fold (used) | 0.405 | 0.799 |
 
-Shuffling rows inflates R² by 0.43 and macro-F1 by 0.18, because neighbouring 30-second samples are nearly identical and end up on both sides of the split. Role A measures the same effect for the random forest (R² 0.997 vs 0.886). This is the reason why all folds hold out whole dates.
+These audit figures are means over the three folds with a fixed α, so they differ from the pooled, tuned scores above. Shuffling rows inflates R² by 0.43 and macro-F1 by 0.18, because neighbouring 30-second samples are nearly identical and end up on both sides of the split. Role A measures the same effect for the random forest (R² 0.997 vs 0.886). This is the reason why all folds hold out whole dates.
 
 A forward time-block CV with a purge gap of 120 rows gives a mean ridge MAE of 94.6 ppm (92.8 ppm without gap), consistent with the day-group MAE of 85 ppm. R² cannot be read in this check: in one block CO₂ is almost constant and R² reaches about −1,300. A permuted target gives R² ≤ 0 on every fold (−0.11, −0.04, −0.83), permuted labels give macro-F1 0.08–0.31 (chance level about 0.25), and two runs with seed 42 are identical.
 
