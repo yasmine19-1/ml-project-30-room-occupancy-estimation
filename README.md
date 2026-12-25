@@ -1,17 +1,42 @@
-# Room Occupancy and Indoor CO2 — Data Preparation v1
+# Room Occupancy and Indoor CO2 Prediction — ML Mini-Project 30
+
+M1 Data Science machine-learning mini-project on the UCI *Room Occupancy Estimation* dataset (10,129 samples, one room, 7 days):
+regression of the CO2 level (`S5_CO2`), classification of the number of occupants (`Room_Occupancy_Count`, 0–3),
+and clustering of environmental states, all on the same dataset with whole-day (leakage-free) cross-validation.
+
+## Division of work
+
+| Role | Member |
+|---|---|
+| A: Regression (`S5_CO2`) | Boulouaret Yasmine |
+| B: Classification (`Room_Occupancy_Count`) | Chioukh Shahrazed |
+| C: Clustering (environmental-state clusters) | Dali Hiba |
+| D: NumPy implementations and validation | Ferrah Hala Rofaida |
+
+Preprocessing, feature engineering, PCA, cross-validation, interpretation and the final report are shared by all members.
 
 ## Run
 
-From the project root, install the pinned environment and run every notebook cell from a fresh kernel:
+From the project root, create the environment and install the dependencies:
 
 ```bash
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-jupyter notebook notebooks/Occupancy_EDA_and_ML_Project.ipynb
+jupyter notebook
 ```
 
-The raw input is `data/Occupancy_Estimation.csv`. Run the notebook top to bottom with seed **42**. Section 14 writes `data/occupancy_prepared.csv` and `data_dictionary.md`.
+Then run each notebook top to bottom from a fresh kernel, in this order. All randomness uses seed **42** (`src/config.py`).
+
+| Order | Notebook | What it does | Main outputs |
+|---|---|---|---|
+| 1 | `notebooks/00_eda.ipynb` | Data audit, EDA, leakage analysis, data preparation | `data/occupancy_prepared.csv`, `data_dictionary.md` |
+| 2 | `notebooks/01_regression.ipynb` | CO2 regression (nested whole-day CV, baselines, linear/PCA/tree models, NumPy ridge, interpretation) | `results/reg_*.csv`, `results/fig13`–`fig19` |
+| 3 | `notebooks/02_classification.ipynb` | Occupancy-count classification | `results/clf_*.csv`, `results/fig1`–`fig6` |
+| 4 | `notebooks/03_clustering.ipynb` | Environmental-state clustering vs occupancy | `results/clustering_*.csv`, `results/fig7`–`fig12` |
+| 5 | `notebooks/04_numpy_from_scratch.ipynb` | NumPy implementations vs scikit-learn, validation audit | `results/numpy_*.csv`, `results/fig20`–`fig21` |
+
+The raw input is `data/Occupancy_Estimation.csv`. Notebooks 01–04 read `data/occupancy_prepared.csv`, which `00_eda` writes (its section 14); the prepared file is also committed, so they can be run on their own. Report drafts are in `reports/`.
 
 ## Preparation decisions
 
